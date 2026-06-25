@@ -1,0 +1,347 @@
+    {
+      "heading": "G9_Gradient and Direct Proportion (Rates of Change)",
+  "topics": [
+    {
+      "heading": "Gradient and Direct Proportion (Rates of Change)",
+      "questions": [
+
+
+  {
+    "questionNo": 1,
+    "question": [
+      "A distance-time graph maps a hiker's journey. The line is perfectly straight and passes through the origin. If the graph shows the hiker reaches 12 kilometres after 1 hour, and 36 kilometres after 3 hours, what distance is reached exactly at the 2-hour mark?",
+      "<br>The hiker has travelled ______ kilometres."
+    ],
+    "input": [""],
+    "answer": ["24"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Using the data from the hiker above who travels 36 kilometres in 3 hours, calculate the speed of the hiker."
+    ],
+    "options": [
+      "12 km/h",
+      "24 km/h",
+      "36 km/h",
+      "108 km/h"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "If you plotted the hiker's journey on a distance-time graph, what would be the exact numerical gradient of the straight line produced?",
+      "<br>The gradient of the graph is ______."
+    ],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The height (h) of a bamboo shoot in millimetres over time (t) in days is modelled by the direct proportion rule h = 6t. What is the exact height of the bamboo shoot after 5 days?",
+      "<br>The height is ______ mm."
+    ],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Using the exact same rule h = 6t for the bamboo shoot, how many days will it take for the shoot to reach a height of 42 millimetres?"
+    ],
+    "options": [
+      "5 days",
+      "6 days",
+      "7 days",
+      "36 days"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The rule h = 6t gives the height of the plant strictly in millimetres. How many days will it take for the plant to reach a height of exactly 3 centimetres?"
+    ],
+    "options": [
+      "0.5 days",
+      "5 days",
+      "18 days",
+      "30 days"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "When two variables x and y are in direct proportion, their mathematical relationship always graphs as a perfectly straight line. What special coordinate point MUST this line pass through?"
+    ],
+    "options": [
+      "The y-intercept (0, 1)",
+      "The x-intercept (1, 0)",
+      "The origin (0, 0)",
+      "It does not pass through a specific point."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "If variable y is directly proportional to variable x, and y = 48 when x = 6, find the constant of proportionality (which is also the gradient).",
+      "<br>The constant of proportionality is ______."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A graph shows the total cost (C) in dollars of buying 'n' kilograms of premium coffee beans. If the gradient of the straight line is 12.5, what does this number represent in real-world terms?"
+    ],
+    "options": [
+      "The number of coffee beans you get for $1.",
+      "The price per kilogram of coffee beans.",
+      "The total cost of all the coffee beans.",
+      "The weight of a single coffee bean."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "On a distance-time graph mapping a delivery van's route, there is a completely horizontal line segment between t = 3 hours and t = 4 hours. What is the vehicle doing during this specific time?"
+    ],
+    "options": [
+      "Travelling at a constant speed.",
+      "Travelling backwards to the depot.",
+      "It has stopped travelling.",
+      "Accelerating rapidly."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Two trains, Train X and Train Y, have their journeys plotted on the exact same distance-time graph. The straight line for Train X is noticeably steeper than the line for Train Y. What does this mean?"
+    ],
+    "options": [
+      "Train X is travelling at a faster speed.",
+      "Train Y is travelling at a faster speed.",
+      "Train X has travelled further in total.",
+      "Train Y had a head start."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Water is pumped into an empty storage tank at a constant rate. It takes exactly 5 hours to fill the tank with 15000 litres of water. What is the gradient of the graph showing volume versus time?",
+      "<br>The gradient is ______."
+    ],
+    "input": [""],
+    "answer": ["3000"]
+  },
+{
+  "questionNo": 13,
+  "question": [
+    "Which of the following linear equations accurately represents a direct proportion relationship?"
+  ],
+  "options": [
+    "y = 12x + 5",
+    "y = 12x",
+    [
+      "y = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "12",
+          "denominator": "x"
+        }
+      }
+    ],
+    "y = x³"
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 14,
+    "question": [
+      "A survey drone ascends at a constant rate. Its altitude (a) in metres after t minutes is given by the rule a = 15t. How high is the drone after half an hour?",
+      "<br>The altitude is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["450"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A competitive cyclist covers exactly 21 kilometres in 1.5 hours. Assuming they maintain a perfectly constant rate, what is the gradient of their distance-time graph?",
+      "<br>The gradient is ______."
+    ],
+    "input": [""],
+    "answer": ["14"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A graph tracks the battery charge level of a smart tablet. For the first 5 minutes, the line segment has a gradient of 15. For the next 5 minutes, the line segment has a gradient of 5. What does this mean about the physical rate of charging?"
+    ],
+    "options": [
+      "The tablet is losing charge in the second 5 minutes.",
+      "The tablet is charging up faster in the first 5 minutes.",
+      "The tablet is charging up faster in the second 5 minutes.",
+      "The charging rate is staying the same."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A fuel pump dispenses petrol at a rate of 300 litres per hour. If you plotted the volume of dispensed fuel against time in minutes, what would be the numerical gradient of the line?"
+    ],
+    "options": [
+      "5",
+      "300",
+      "18000",
+      "0.2"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Variables x and y are in direct proportion. When x = 4, y = 28. What is the exact value of y when x = 6?",
+      "<br>The value of y is ______."
+    ],
+    "input": [""],
+    "answer": ["42"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A graph shows the volume of fuel remaining in an aircraft's tank during flight. The gradient of the straight line is -40. What does this negative value signify?"
+    ],
+    "options": [
+      "The aircraft is gaining 40 litres of fuel every minute.",
+      "The aircraft is consuming 40 litres of fuel every minute.",
+      "The aircraft holds exactly 40 litres of fuel in total.",
+      "The engines have been turned off."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A freight train's journey has three distinct parts on a distance-time graph: an initial line with gradient 80, a middle horizontal line, and a final line with gradient 50. During which part is the train travelling the slowest WITHOUT being completely stopped?"
+    ],
+    "options": [
+      "The first part (gradient 80).",
+      "The middle part (horizontal line).",
+      "The final part (gradient 50).",
+      "They travel at the same speed the whole time."
+    ],
+    "answer": 2
+  },
+  
+  {
+    "questionNo": 21,
+    "question": [
+      "Three birds are tracked during an ornithology study to observe their top speeds.<br><b>Peregrine Falcon:</b> Travels 200 metres in 4 seconds.<br><b>Racing Pigeon:</b> Travels 2.4 kilometres in 1 minute.<br><b>Sailfish (Marine equivalent):</b> Travels at a steady rate of 108 kilometres per hour.<br>Which animal is travelling the fastest?"
+    ],
+    "options": [
+      "The Peregrine Falcon",
+      "The Racing Pigeon",
+      "The Sailfish",
+      "They are all travelling at the exact same speed."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "A hybrid SUV's trip computer displays an average fuel economy of 8.0 litres per 100 kilometres. If the capacity of the vehicle's petrol tank is 72 litres, how many kilometres can the car travel on a completely full tank?",
+      "<br>The car can travel ______ kilometres."
+    ],
+    "input": [""],
+    "answer": ["900"]
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "The perimeter of a perfect square is calculated using the rule P = 4s. Because 4 is a constant multiplier, the perimeter is directly proportional to the side length (s), forming a straight line graph.<br><br>Is the total area of the square (A = s²) directly proportional to its side length?"
+    ],
+    "options": [
+      "Yes, because squares always have perfectly straight edges.",
+      "Yes, because as the side length increases, the area also increases.",
+      "No, because the side length is squared, meaning it will form a curved graph.",
+      "No, because the area rule does not contain the number 4."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A triangle is drawn with a permanently fixed base length of 16 centimetres, but its vertical height (h) is variable and can be adjusted. Which linear rule represents the total area (A) of this specific triangle, and what is its rate of change with respect to the height?"
+    ],
+    "options": [
+      "A = 16h, with a rate of change of 16.",
+      "A = 8h, with a rate of change of 8.",
+      "A = h + 16, with a rate of change of 1.",
+      "A = 32h, with a rate of change of 32."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "An audio equipment store charges a fee to hire out a professional speaker system. A graph of the total cost ($) versus the number of days hired is plotted. The straight line starts directly on the y-axis at $75 and passes through the point (5 days, $200). What does the y-intercept of $75 physically represent in this context?"
+    ],
+    "options": [
+      "The cost to run the speakers per day.",
+      "The total cost for 75 days of hire.",
+      "A fixed, upfront hiring deposit paid before any days are counted.",
+      "The maximum amount the store is allowed to charge."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "Using the exact same speaker hire data from the previous question (starts at an initial fee of $75, and costs a total of $200 for 5 days), calculate the exact daily rate of hire.",
+      "<br>The daily rate is $______ per day."
+    ],
+    "input": [""],
+    "answer": ["25"]
+  },
+  {
+    "questionNo": 27,
+    "question": [
+      "Two friends are managing their holiday funds. Friend A starts with $0 in their account and saves exactly $60 every month. Friend B starts with $840 in their account, but spends exactly $45 of it every month. After how many months will both friends have the exact same amount of money?",
+      "<br>They will have the same amount after ______ months."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 28,
+    "question": [
+      "A straight-line conversion graph is drawn on a Cartesian plane to convert Pounds (plotted on the x-axis) into Kilograms (plotted on the y-axis). The line passes perfectly through the origin (0, 0) and the coordinate point (10, 4.5). What does the numerical gradient of this specific line physically represent?"
+    ],
+    "options": [
+      "The number of Pounds contained in exactly 1 Kilogram.",
+      "The number of Kilograms contained in exactly 1 Pound.",
+      "The total mass of 10 Pounds.",
+      "The gravitational pull on the object."
+    ],
+    "answer": 1
+  }
+
+
+
+]
+
+
+    }
+  ]
+}
